@@ -1,0 +1,137 @@
+      1400: "#include <stdio.h>\nint main(){int n;scanf(\"%d\",&n);printf(\"%d\",~n);return 0;}",
+      1401: "#include <stdio.h>\nint main(){int a,b;scanf(\"%d%d\",&a,&b);printf(\"%d\",a|b);return 0;}",
+      1402: "#include <stdio.h>\nint main(){int a,b,c=0;scanf(\"%d%d\",&a,&b);int x=a|b;while(x){c+=x&1;x>>=1;}printf(\"%d\",c);return 0;}",
+      1403: "#include <stdio.h>\nint main(){int a,c;scanf(\"%d%d\",&a,&c);printf(\"%d\",a^c);return 0;}",
+      1404: "#include <stdio.h>\nint main(){long long a,b;scanf(\"%lld%lld\",&a,&b);printf(a==b?\"Same\":\"Not Same\");return 0;}",
+      1405: "#include <stdio.h>\nint main(){int n;scanf(\"%d\",&n);printf(\"%d\",n%10==3?-1:n);return 0;}",
+      1406: "#include <stdio.h>\nint main(){int k,a,b,c;scanf(\"%d%d%d%d\",&k,&a,&b,&c);printf(\"%d\",(a<=k)+(b<=k)+(c<=k));return 0;}",
+      1407: "#include <stdio.h>\nint main(){unsigned long long n;scanf(\"%llu\",&n);printf(n%2==0?\"good\":\"bad\");return 0;}",
+      1408: "#include <stdio.h>\nint main(){int n;scanf(\"%d\",&n);printf(n<120?\"green\":\"red\");return 0;}",
+      1409: "#include <stdio.h>\nint main(){int a,b;scanf(\"%d%d\",&a,&b);printf(\"%d\",b>=a?2:(b*2>=a?1:0));return 0;}",
+      1410: "#include <stdio.h>\nint main(){int n;scanf(\"%d\",&n);printf(n>=90?\"A등급\":n>=80?\"B등급\":n>=70?\"C등급\":n>=60?\"D등급\":\"E등급\");return 0;}",
+      1411: "#include <stdio.h>\nint main(){double w,h;scanf(\"%lf%lf\",&w,&h);double b=w/((h/100)*(h/100));printf(b<20?\"저체중\":b<25?\"정상\":b<30?\"과체중\":\"비만\");return 0;}",
+      1412: "#include <stdio.h>\nint main(){int n;scanf(\"%d\",&n);printf(n>=80?\"HFM\":n>=20?\"OFM\":n>=10?\"LPM\":\"SFM\");return 0;}",
+      1413: "#include <stdio.h>\nint main(){int w,d;scanf(\"%d%d\",&w,&d);if(w==0)printf(d<=5?\"Walk\":d<=10?\"Bike\":d<=20?\"Train\":\"Airplane\");else printf(d<=20?\"Bus\":\"Airplane\");return 0;}",
+      1414: "#include <stdio.h>\nint main(){int a,d;char *w[]={\"Mon\",\"Tue\",\"Wed\",\"Thur\",\"Fri\",\"Sat\",\"Sun\"};scanf(\"%d%d\",&a,&d);printf(\"%s\",w[(a+d-1)%7]);return 0;}",
+      1415: "#include <stdio.h>\nint main(){int n,m,c1,c2;scanf(\"%d%d%d%d\",&n,&m,&c1,&c2);printf(n>=c1&&m>=c2?\"success\":n<c1&&m>=c2?\"again\":\"fail\");return 0;}",
+      1416: "#include <stdio.h>\nint main(){long long n;scanf(\"%lld\",&n);n/=2;printf(\"%lld\",n*(n+1));return 0;}",
+      1417: "#include <stdio.h>\nint main(){int n;scanf(\"%d\",&n);for(int i=1;i<=9;i++)printf(\"%d * %d = %d\\n\",n,i,n*i);return 0;}",
+      1418: "#include <stdio.h>\nint main(){int a,b;scanf(\"%d%d\",&a,&b);for(int i=a;i<=b;i++)printf(\"%d%c\",i,i==b?'\\n':' ');return 0;}",
+      1419: "#include <stdio.h>\nint main(){int n,x;scanf(\"%d%d\",&n,&x);for(int i=0;i<5;i++)printf(\"%d%c\",(x+i-1)%n+1,i==4?'\\n':' ');return 0;}",
+      1420: "#include <stdio.h>\nint main(){int n,m;scanf(\"%d%d\",&n,&m);for(int i=0;i<m;i++){for(int j=0;j<n;j++)printf(\"@\");printf(\"\\n\");}return 0;}",
+      1421: "#include <stdio.h>\nint main(){int n,m;scanf(\"%d%d\",&n,&m);for(int i=0;i<m;i++){for(int j=0;j<n/2;j++)printf(\"@\");for(int j=n/2;j<n;j++)printf(\"#\");printf(\"\\n\");}return 0;}",
+      1422: "#include <stdio.h>\nint main(){int n,bw=1;long long bs=-1;scanf(\"%d\",&n);for(int i=1;i<=n;i++){long long s=0,x;for(int j=0;j<7;j++){scanf(\"%lld\",&x);s+=x;}if(s>bs){bs=s;bw=i;}}printf(\"%d %lld\",bw,bs);return 0;}",
+      1423: "#include <stdio.h>\nint main(){int k,bw=1,bc=0;long long bs=-1;scanf(\"%d\",&k);for(int i=1;i<=k;i++){int n;long long s=0,x;scanf(\"%d\",&n);for(int j=0;j<n;j++){scanf(\"%lld\",&x);s+=x;}if(s>bs){bs=s;bw=i;bc=n;}}printf(\"%d %d %lld\",bw,bc,bs);return 0;}",
+      1424: "#include <stdio.h>\nint main(){int n;long long a=1,b=1;scanf(\"%d\",&n);for(int i=1;i<=n;i++){long long v=i<=2?1:a+b; if(i>2){a=b;b=v;} printf(\"%lld%c\",v,i==n?'\\n':' ');}return 0;}",
+      1425: "#include <stdio.h>\nint main(){int day,date,c=0;scanf(\"%d%d\",&day,&date);printf(\"일 월 화 수 목 금 토\\n\");for(int i=0;i<day;i++){printf(\"   \");c++;}for(int d=1;d<=date;d++){printf(\"%2d\",d);c++;if(c%7==0)printf(\"\\n\");else printf(\" \");}return 0;}",
+      1426: "#include <stdio.h>\nint main(){long long n,s=0;scanf(\"%lld\",&n);while(n){s+=n%10;n/=10;}printf(\"%d\",s<5);return 0;}",
+      1427: "#include <stdio.h>\nint main(){char a,b;int c;scanf(\"%c%c%d\",&a,&b,&c);for(int i=a-'A'+1;i<=b-'A'+1;i++)printf(\"%d%c\",i*c,i==b-'A'+1?'\\n':' ');return 0;}",
+      1428: "#include <stdio.h>\nint main(){int k,n,c=0;scanf(\"%d\",&k);while(k--){scanf(\"%d\",&n);if(195<=n&&n<=205)c++;}printf(\"%d\",c);return 0;}",
+      1429: "#include <stdio.h>\nint main(){int k,n,cnt=0;char m;scanf(\"%d\",&k);while(k--){scanf(\"%d %c\",&n,&m);if(195<=n&&n<=210&&m=='X')cnt++;}printf(\"%d\",cnt);return 0;}",
+      1430: "#include <stdio.h>\nint main(){int n,m,x,y;scanf(\"%d%d%d%d\",&n,&m,&x,&y);for(int i=1;i<=n;i++){for(int j=1;j<=m;j++)printf(i==x&&j==y?\"O\":\"X\");printf(\"\\n\");}return 0;}",
+      1431: "#include <stdio.h>\nint main(){int n,m,x,c=0;scanf(\"%d%d\",&n,&m);for(int i=0;i<n*m;i++){scanf(\"%d\",&x);if(x==0)c++;}printf(\"%d\",c);return 0;}",
+      1432: "#include <stdio.h>\nint main(){int n,l,h,c=0;scanf(\"%d%d\",&n,&l);for(int i=0;i<n;i++){scanf(\"%d\",&h);if(h>=l)c++;}printf(\"%d\",c);return 0;}",
+      1433: "#include <stdio.h>\nint main(){long long n,m,r=0;scanf(\"%lld%lld\",&n,&m);for(long long i=n;i<=m;i++){if(i%2==0)r+=i;else if(i%3==0)r*=i;else r-=i;}printf(\"%lld\",r);return 0;}",
+      1434: "#include <stdio.h>\nint main(){int a,b,first=1;scanf(\"%d%d\",&a,&b);for(int i=1;i<=10000;i++){if(a%i==0||b%i==0){if(!first)printf(\" \");printf(\"%d\",i);first=0;}}return 0;}",
+      1435: "#include <stdio.h>\nint main(){int n,s=0;scanf(\"%d\",&n);for(int i=1;i<=n;i++)if(n%i==0)s+=i;printf(\"%d\",s);return 0;}",
+      1436: "#include <stdio.h>\nint main(){int n,a[31],m;scanf(\"%d\",&n);for(int i=1;i<=n;i++)scanf(\"%d\",&a[i]);scanf(\"%d\",&m);printf(\"%d\",a[m]);return 0;}",
+      1437: "#include <stdio.h>\nint main(){int n,a[64],m,k,s=0;scanf(\"%d\",&n);for(int i=1;i<=n;i++)scanf(\"%d\",&a[i]);scanf(\"%d%d\",&m,&k);if(m+k-1>n){printf(\"-1\");return 0;}for(int i=m;i<m+k;i++)s+=a[i];printf(\"%d\",s);return 0;}",
+      1438: "#include <stdio.h>\nint main(){int n,a[101];scanf(\"%d\",&n);for(int i=0;i<n;i++)scanf(\"%d\",&a[i]);for(int i=n-1;i>=0;i--)printf(\"%d%c\",a[i],i?' ':'\\n');return 0;}",
+      1439: "#include <stdio.h>\nint main(){int n,k,a[101],s=0,b=0;scanf(\"%d%d\",&n,&k);for(int i=0;i<n;i++)scanf(\"%d\",&a[i]);for(int i=0;i<k;i++)s+=a[i];b=s;for(int i=k;i<n;i++){s+=a[i]-a[i-k];if(s>b)b=s;}printf(\"%d\",b);return 0;}",
+      1440: "#include <stdio.h>\nint main(){int n,x,c[31]={0},mx=0,w=0,t=0;scanf(\"%d\",&n);for(int i=0;i<n;i++){scanf(\"%d\",&x);c[x]++;}for(int i=1;i<=n;i++){if(c[i]>mx){mx=c[i];w=i;t=1;}else if(c[i]==mx)t++;}if(t>1)printf(\"동점자가 있어 투표를 다시 합니다.\");else printf(\"반장은 기호 %d번 입니다.\",w);return 0;}",
+      1441: "#include <stdio.h>\nint main(){int win[6],bonus,x,match=0,b=0;for(int i=0;i<6;i++)scanf(\"%d\",&win[i]);scanf(\"%d\",&bonus);for(int i=0;i<6;i++){scanf(\"%d\",&x);if(x==bonus)b=1;for(int j=0;j<6;j++)if(x==win[j])match++;}if(match==6)printf(\"1등\");else if(match==5&&b)printf(\"2등\");else if(match==5)printf(\"3등\");else if(match==4)printf(\"4등\");else if(match==3)printf(\"5등\");else printf(\"다음기회에\");return 0;}",
+      1442: "#include <stdio.h>\nint main(){int n,x;scanf(\"%d\",&n);for(int i=0;i<n;i++){scanf(\"%d\",&x);if(x>20){printf(\"%d\",x);return 0;}}printf(\"OK\");return 0;}",
+      1443: "#include <stdio.h>\nint main(){char a[8],b[8];scanf(\"%s%s\",a,b);for(int i=0;i<5;i++)printf(\"%c%c\",a[i],b[i]);return 0;}",
+      1444: "#include <stdio.h>\nint main(){int r,c,x;scanf(\"%d%d\",&r,&c);for(int i=0;i<r;i++){for(int j=0;j<c;j++){scanf(\"%d\",&x);if(x==-1)x=0;printf(\"%d%c\",x,j==c-1?'\\n':' ');}}return 0;}",
+      1445: "#include <stdio.h>\nint main(){int r,c,a[100][100];scanf(\"%d%d\",&r,&c);for(int i=0;i<r;i++)for(int j=0;j<c;j++)scanf(\"%d\",&a[i][j]);for(int i=0;i<r;i++){int ok=1;for(int j=0;j<c;j++)if(a[i][j]==-1)ok=0;if(ok){for(int j=0;j<c;j++)printf(\"%d%c\",a[i][j],j==c-1?'\\n':' ');}}return 0;}",
+      1446: "#include <stdio.h>\nint main(){int n,k,x,y;char g[20][20];scanf(\"%d%d\",&n,&k);for(int i=0;i<n;i++)for(int j=0;j<n;j++)g[i][j]='0';while(k--){scanf(\"%d%d\",&x,&y);g[x][y]='X';}for(int i=0;i<n;i++){for(int j=0;j<n;j++)printf(\"%c%c\",g[i][j],j==n-1?'\\n':' ');}return 0;}",
+      1447: "#include <stdio.h>\nint main(){int n,x,y,m,a[100][100],s=0;scanf(\"%d%d%d%d\",&n,&x,&y,&m);for(int i=0;i<n;i++)for(int j=0;j<n;j++)scanf(\"%d\",&a[i][j]);for(int i=x;i<x+m;i++)for(int j=y;j<y+m;j++)s+=a[i][j];printf(\"%d\",s/(m*m));return 0;}",
+      1448: "#include <stdio.h>\nint main(){int n;scanf(\"%d\",&n);for(int i=1;i<=n;i++){for(int j=0;j<i;j++)printf(i%2?\"@\":\"$\");printf(\"\\n\");}return 0;}",
+      1449: "#include <stdio.h>\nint main(){int h,w,m,a[101][101]={0},sh,sw,eh,ew,c;scanf(\"%d%d%d\",&h,&w,&m);while(m--){scanf(\"%d%d%d%d%d\",&sh,&sw,&eh,&ew,&c);for(int i=sh;i<=eh;i++)for(int j=sw;j<=ew;j++)a[i][j]=c;}for(int i=1;i<=h;i++){for(int j=1;j<=w;j++)printf(\"%d%c\",a[i][j],j==w?'\\n':' ');}return 0;}",
+      1450: "#include <stdio.h>\nint main(){int n,k,x,y,c[51][51]={0};scanf(\"%d%d\",&n,&k);while(k--){scanf(\"%d%d\",&x,&y);c[x][y]=-99;for(int dx=-1;dx<=1;dx++)for(int dy=-1;dy<=1;dy++){int nx=x+dx,ny=y+dy;if(1<=nx&&nx<=n&&1<=ny&&ny<=n&&c[nx][ny]!=-99)c[nx][ny]++;}}for(int i=1;i<=n;i++){for(int j=1;j<=n;j++){if(c[i][j]<0)printf(\"x\");else printf(\"%d\",c[i][j]);printf(j==n?\"\\n\":\" \");}}return 0;}",
+      1451: "#include <stdio.h>\nint main(){int n,a[100][100];long long s=0;scanf(\"%d\",&n);for(int i=0;i<n;i++)for(int j=0;j<n;j++){scanf(\"%d\",&a[i][j]);s+=a[i][j];}int avg=s/(n*n);for(int i=0;i<n;i++){for(int j=0;j<n;j++){int v=a[i][j]+(avg-a[i][j])/2;printf(\"%d%c\",v,j==n-1?'\\n':' ');}}return 0;}",
+      1452: "#include <stdio.h>\nint mdays[]={0,31,28,31,30,31,30,31,31,30,31,30,31};int leap(int y){return y%400==0||(y%4==0&&y%100!=0);}int main(){int y,m,d,n;scanf(\"%d%d%d%d\",&y,&m,&d,&n);while(n--){d++;int lim=mdays[m]+(m==2&&leap(y));if(d>lim){d=1;m++;if(m>12){m=1;y++;}}}printf(\"%d년 %d월 %d일\",y,m,d);return 0;}",
+      1453: "#include <stdio.h>\nint main(){int y;char *gan[]={\"경\",\"신\",\"임\",\"계\",\"갑\",\"을\",\"병\",\"정\",\"무\",\"기\"};char *ji[]={\"신\",\"유\",\"술\",\"해\",\"자\",\"축\",\"인\",\"묘\",\"진\",\"사\",\"오\",\"미\"};char *animal[]={\"원숭이\",\"닭\",\"개\",\"돼지\",\"쥐\",\"소\",\"호랑이\",\"토끼\",\"용\",\"뱀\",\"말\",\"양\"};scanf(\"%d\",&y);printf(\"%s%s년 %s띠\",gan[y%10],ji[y%12],animal[y%12]);return 0;}",
+      1454: "#include <stdio.h>\nint main(){int n;long long a,b,ans=0;scanf(\"%d\",&n);while(n--){scanf(\"%lld%lld\",&a,&b);long long s=a/4;ans+=s*s-b;}printf(\"%lld\",ans);return 0;}",
+      1455: "#include <stdio.h>\nint main(){int a,b,c,d;int A[8][8]={{0,7,0,1,2,3,0,8},{1,9,8,7,0,4,1,0},{2,0,4,5,3,1,7,2},{7,1,6,5,0,1,6,0},{0,1,0,9,7,8,0,3},{3,5,0,4,0,1,6,5},{9,0,8,0,9,2,9,4},{0,1,2,7,5,3,0,6}};scanf(\"%d%d%d%d\",&a,&b,&c,&d);for(int i=0;i<8;i++)for(int j=0;j<8;j++)if(A[i][j]==a)A[i][j]=b;c--;d--;int s=A[c][d];if(s){if(c>0)s+=A[c-1][d];if(c<7)s+=A[c+1][d];if(d>0)s+=A[c][d-1];if(d<7)s+=A[c][d+1];}printf(\"%d\",s);return 0;}",
+      1456: "#include <stdio.h>\nint has1(int x){if(x==0)return 0;while(x){if(x%10==1)return 1;x/=10;}return 0;}int main(){int h,m,s,c=0;scanf(\"%d%d%d\",&h,&m,&s);for(int i=0;i<=h;i++)for(int j=0;j<60;j++)for(int k=0;k<60;k++){if(i==h&&(j>m||(j==m&&k>s)))break;if(has1(i)||has1(j)||has1(k))c++;}printf(\"%d\",c);return 0;}",
+      1457: "#include <stdio.h>\nvoid f(int n){if(n>1)f(n/2);printf(\"%d\",n%2);}int main(){int n;scanf(\"%d\",&n);if(n==0)printf(\"0\");else f(n);return 0;}",
+      1458: "#include <stdio.h>\nint main(){int n,b=999;scanf(\"%d\",&n);for(int a=0;a*3<=n;a++)for(int c=0;a*3+c*5<=n;c++)if(a*3+c*5==n&&a+c<b)b=a+c;printf(\"%d\",b==999?-1:b);return 0;}",
+      1459: "#include <stdio.h>\nint main(){int n,x,b=-1000000000,s=0;scanf(\"%d\",&n);for(int i=0;i<n;i++){scanf(\"%d\",&x);if(s<0)s=x;else s+=x;if(s>b)b=s;}printf(\"%d\",b);return 0;}"
+    };
+
+    const buildButton = document.getElementById("build");
+    const copyButton = document.getElementById("copy");
+    const bookmarklet = document.getElementById("bookmarklet");
+    const scriptBox = document.getElementById("script");
+    const status = document.getElementById("status");
+
+    function parseProblemIds(value) {
+      const ids = new Set();
+      for (const raw of value.split(/[\s,]+/)) {
+        const part = raw.trim();
+        if (!part) continue;
+        const range = part.match(/^(\d+)\s*-\s*(\d+)$/);
+        if (range) {
+          const a = Number(range[1]);
+          const b = Number(range[2]);
+          const start = Math.min(a, b);
+          const end = Math.max(a, b);
+          for (let id = start; id <= end; id++) ids.add(id);
+          continue;
+        }
+        if (/^\d+$/.test(part)) ids.add(Number(part));
+      }
+      return [...ids].sort((a, b) => a - b);
+    }
+
+    function buildRunner() {
+      const startId = Number(document.getElementById("startId").value || 1051);
+      const endId = Number(document.getElementById("endId").value || startId);
+      const ids = parseProblemIds(document.getElementById("problemIds").value || "");
+      const language = String(document.getElementById("language").value || "auto");
+      const delay = Number(document.getElementById("delay").value || 1500);
+      const selectedSolutions = {};
+      const allIds = new Set([...Object.keys(SOLUTIONS), ...Object.keys(C_SOLUTIONS)]);
+      for (const id of allIds) {
+        if (language === "auto") {
+          if (SOLUTIONS[id]) selectedSolutions[id] = { language: "6", source: SOLUTIONS[id] };
+          else if (C_SOLUTIONS[id]) selectedSolutions[id] = { language: "0", source: C_SOLUTIONS[id] };
+        } else if (language === "6" && SOLUTIONS[id]) {
+          selectedSolutions[id] = { language: "6", source: SOLUTIONS[id] };
+        } else if (language === "0" && C_SOLUTIONS[id]) {
+          selectedSolutions[id] = { language: "0", source: C_SOLUTIONS[id] };
+        }
+      }
+      const payload = { startId, endId, ids, delay, solutions: selectedSolutions };
+      return `(async()=>{const cfg=${JSON.stringify(payload)};const sleep=ms=>new Promise(r=>setTimeout(r,ms));const log=(m)=>{console.log('[CodeCorrect]',m);let box=document.getElementById('cc-auto-log');if(!box){box=document.createElement('pre');box.id='cc-auto-log';box.style.cssText='position:fixed;right:12px;bottom:12px;z-index:999999;max-width:520px;max-height:360px;overflow:auto;background:#111;color:#fff;padding:12px;border-radius:8px;font:12px Consolas,monospace;white-space:pre-wrap';document.body.appendChild(box)}box.textContent+=m+'\\n'};if(location.hostname!=='www.codecorrect.kr'&&location.hostname!=='codecorrect.kr'){alert('CodeCorrect ?섏씠吏?먯꽌 ?ㅽ뻾?섏꽭??');return}async function csrf(){const t=await fetch('/csrf.php',{credentials:'include'}).then(r=>r.text());const m=t.match(/name=["']csrf["']\\s+value=["']([^"']+)/);if(!m)throw new Error('CSRF token not found');return m[1]}async function submit(id,source,language){await fetch('/submitpage.php?id='+id,{credentials:'include'});const body=new URLSearchParams({id:String(id),problem_id:String(id),language,source,csrf:await csrf()});const res=await fetch('/submit.php',{method:'POST',credentials:'include',headers:{'content-type':'application/x-www-form-urlencoded'},body});const text=await res.text();if(text.includes('濡쒓렇?명븯?몄슂')||text.includes('loginpage.php'))throw new Error('濡쒓렇?몄씠 ?꾩슂?⑸땲??');return text}let ok=0,fail=0,skip=0;const ids=cfg.ids.length?cfg.ids:Array.from({length:cfg.endId-cfg.startId+1},(_,i)=>cfg.startId+i);for(const id of ids){const item=cfg.solutions[id];if(!item){skip++;log(id+': skip, known solution ?놁쓬');continue}try{log(id+': submit');await submit(id,item.source,item.language);ok++;log(id+': submitted');await sleep(cfg.delay)}catch(e){fail++;log(id+': failed - '+e.message)}}alert('?꾨즺: ?쒖텧 '+ok+'媛? ?ㅽ뙣 '+fail+'媛? 嫄대꼫??'+skip+'媛? 梨꾩젏湲곕줉???뺤씤?섏꽭??');})();`;
+    }
+
+    function refresh() {
+      const runner = buildRunner();
+      scriptBox.value = runner;
+      bookmarklet.href = "javascript:" + encodeURIComponent(runner);
+      const ids = parseProblemIds(document.getElementById("problemIds").value || "");
+      const selected = document.getElementById("language").value;
+      const lang = selected === "auto" ? "자동" : selected === "0" ? "C" : "Python";
+      status.textContent = ids.length ? `${lang} / ${ids.length}개 문제 번호로 준비됐습니다.` : `${lang} / 범위로 준비됐습니다.`;
+    }
+
+    buildButton.addEventListener("click", refresh);
+    copyButton.addEventListener("click", async () => {
+      refresh();
+      try {
+        await navigator.clipboard.writeText(scriptBox.value);
+        status.textContent = "?ㅽ겕由쏀듃瑜?蹂듭궗?덉뒿?덈떎. CodeCorrect ?섏씠吏 肄섏넄?먯꽌 ?ㅽ뻾?섏꽭??";
+      } catch (error) {
+        scriptBox.focus();
+        scriptBox.select();
+        document.execCommand("copy");
+        status.textContent = "蹂듭궗瑜??쒕룄?덉뒿?덈떎. ???먮떎硫??꾨옒 ?ㅽ겕由쏀듃 ?꾩껜瑜?吏곸젒 ?좏깮?댁꽌 蹂듭궗?섏꽭??";
+      }
+    });
+
+    refresh();
+  </script>
+</body>
+</html>
